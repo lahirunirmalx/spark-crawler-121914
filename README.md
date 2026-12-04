@@ -1,2 +1,3 @@
 # spark-crawler-121914
-Experimental tooling
+
+Service prototype, work in progress.
